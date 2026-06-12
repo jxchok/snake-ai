@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# PyTorch / ML models (optional but recommended)
+models/
+*.pth
+
+viewtest.py
